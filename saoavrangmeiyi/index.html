@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骚av_影视视频点播_内容聚合平台</title>
+<meta name="description" content="骚av是专注影视视频点播与内容聚合的品牌官网，提供影片分类导航、排行榜、精选专题与使用指南，帮助用户高效浏览与理解视频资源。">
+<meta name="keywords" content="骚av,影视视频点播,内容聚合平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="骚av_影视视频点播_内容聚合平台">
+<meta property="og:description" content="骚av是专注影视视频点播与内容聚合的品牌官网，提供影片分类导航、排行榜、精选专题与使用指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3d4ee8;
+  --brand-deep:#26308f;
+  --brand-soft:#e8eafc;
+  --accent:#e8632f;
+  --ink:#1c2130;
+  --ink-2:#4a5169;
+  --line:#dfe2ee;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(38,48,143,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.2rem)}
+h2{font-size:clamp(1.25rem,2.6vw,1.7rem)}
+h3{font-size:1.05rem}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:92%;max-width:1160px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.4rem}
+.logo span{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--accent)}
+.nav{margin-left:auto}
+.nav-toggle{display:none;background:var(--brand-soft);color:var(--brand-deep);border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer}
+.nav ul{display:flex;list-style:none;gap:.3rem;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.3rem .5rem}
+.search-box input{border:0;outline:none;font-size:.92rem;width:9.5rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.32rem .7rem;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-deep)}
+.search-tip{width:100%;font-size:.85rem;color:var(--accent);min-height:0}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#252f8c 0%,#3d4ee8 55%,#5b6df0 100%);color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.09)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero .lead{font-size:1.02rem;color:#e4e7ff;max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-block;border-radius:11px;padding:.65rem 1.2rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .18s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#cf5223;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.5rem}
+.hero-card ul{list-style:none;padding:0;margin:0;font-size:.9rem;color:#e8eaff}
+.hero-card li{display:flex;justify-content:space-between;padding:.32rem 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.hero-card li:last-child{border-bottom:0}
+
+/* section base */
+section{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.6rem}
+.section-head .kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1px;color:var(--brand);background:var(--brand-soft);padding:.2rem .6rem;border-radius:999px;margin-bottom:.6rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.35rem .85rem;font-size:.88rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(38,48,143,.14)}
+.card-media{aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-body{padding:1rem 1.1rem 1.2rem}
+.card-body h3{margin-bottom:.4rem;font-size:1.02rem}
+.card-body p{color:var(--ink-2);font-size:.9rem;margin-bottom:.7rem}
+.tag{display:inline-block;font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:.1rem .5rem;margin-right:.3rem}
+.meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .65rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.18s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ranking */
+.rank-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.rank-item{display:flex;align-items:center;gap:1rem;padding:.85rem 1.1rem;border-bottom:1px solid var(--line);transition:background .18s}
+.rank-item:last-child{border-bottom:0}
+.rank-item:hover{background:#f3f4fd}
+.rank-num{flex:0 0 2rem;height:2rem;display:grid;place-items:center;border-radius:9px;background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.9rem}
+.rank-item:nth-child(1) .rank-num{background:var(--accent);color:#fff}
+.rank-item:nth-child(2) .rank-num{background:#f0a03c;color:#fff}
+.rank-item:nth-child(3) .rank-num{background:#8a93d8;color:#fff}
+.rank-main{flex:1;min-width:0}
+.rank-main strong{display:block;font-size:.98rem}
+.rank-main span{font-size:.84rem;color:var(--ink-2)}
+.rank-score{font-weight:800;color:var(--brand);font-size:.95rem}
+
+/* article / prose */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.prose h3{color:var(--brand-deep)}
+.prose p{color:var(--ink-2)}
+.prose blockquote{margin:1rem 0;padding:.8rem 1rem;border-left:3px solid var(--brand);background:var(--brand-soft);border-radius:0 10px 10px 0;color:var(--brand-deep);font-size:.94rem}
+.article-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:start}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.side-box h3{font-size:.98rem;margin-bottom:.7rem}
+.side-box ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.side-box li{padding:.4rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.side-box li:last-child{border-bottom:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:.9rem 1.1rem;font-size:.97rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q::after{content:"+";font-weight:800;color:var(--brand)}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem}
+.faq-a p{color:var(--ink-2);font-size:.9rem;margin:0}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#e2e5ff;margin:0;font-size:.94rem}
+.cta .btn-primary{white-space:nowrap}
+
+/* footer */
+.site-footer{background:#1d2340;color:#c3c8e2;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+.site-footer li{padding:.22rem 0}
+.site-footer a{color:#c3c8e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9aa1c6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(28,33,48,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:100}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal-close{margin-top:1rem;border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.5rem 1rem;cursor:pointer}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:60;box-shadow:var(--shadow)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{margin-left:auto;order:3;width:100%}
+  .nav ul{display:none;flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .nav.open ul{display:flex}
+  .search-box input{width:100%;min-width:0}
+  .search-wrap{flex:1;order:2}
+  .header-inner{gap:.6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.6rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"骚av",
+      "url":"https://example.com/",
+      "description":"骚av是专注影视视频点播与内容聚合的品牌官网，提供影片分类导航、排行榜、精选专题与使用指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"骚av",
+      "url":"https://example.com/",
+      "description":"影视视频点播与内容聚合品牌，提供分类导航、榜单与专题服务。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="骚av首页"><span></span>骚av</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <div class="search-wrap">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内内容搜索">
+        <input type="search" id="searchInput" placeholder="搜索影片或专题…" aria-label="输入关键词搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#library">影片导航</a></li>
+        <li><a href="#ranking">热榜推荐</a></li>
+        <li><a href="#insight">内容解析</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag" style="background:rgba(255,255,255,.18);color:#fff">影视视频点播 · 内容聚合</span>
+        <h1 id="heroTitle">骚av：让每一次视频点播浏览都清晰有序</h1>
+        <p class="lead">骚av围绕影视视频点播与内容聚合展开，把分散的影片信息整理成可检索、可筛选、可追踪的分类体系，提供榜单、专题、解析与使用指南，帮助用户在丰富的内容里快速找到想看的方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览影片导航</a>
+          <a class="btn btn-ghost" href="#ranking">查看本期热榜</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据速览">
+        <h3>平台内容速览</h3>
+        <ul>
+          <li><span>影片分类入口</span><strong>28</strong></li>
+          <li><span>精选专题合集</span><strong>46</strong></li>
+          <li><span>内容解析档案</span><strong>120+</strong></li>
+          <li><span>每月更新条目</span><strong>300+</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌概览</span>
+        <h2 id="overviewTitle">骚av 为什么要把“点播”做成一套内容体系</h2>
+        <p>视频点播的价值不只在播放，更在于把内容组织得可理解、可比较、可探索。骚av以内容聚合为方法，让影视视频点播从零散入口变成有结构的浏览路径。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="骚av影片分类入口的影院银幕场景示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>分类导航，先定方向</h3>
+            <p>按题材、地区、年代与时长搭建立体分类，让影视视频点播的入口从一条条链接变成一张可读的地图。</p>
+            <span class="tag">分类体系</span><span class="tag">导航</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="骚av内容聚合专题的拍摄片场灯光示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>内容聚合，减少反复搜索</h3>
+            <p>把同一主题、同一风格或同一创作脉络的作品聚合在一起，让内容聚合平台承担“选题助手”的角色。</p>
+            <span class="tag">聚合</span><span class="tag">专题</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="骚av影片榜单评分与排序的界面氛围示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>榜单与解析，辅助判断</h3>
+            <p>榜单提供即时参考，解析补充背景信息，两者结合让视频点播的选择更有依据，而不是凭封面决定。</p>
+            <span class="tag">榜单</span><span class="tag">解析</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影片导航</span>
+        <h2 id="libraryTitle">按标签筛选骚av的影片导航</h2>
+        <p>点击下方标签即可筛选影片条目；每个条目附有简要内容说明与互动按钮，方便收藏与反馈。</p>
+      </div>
+      <div class="filters" id="filterBar" aria-label="影片标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="喜剧">喜剧</button>
+        <button class="chip" data-filter="短片">短片</button>
+      </div>
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tag="剧情">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="骚av剧情类影片的城市夜景剧照示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《长夜回声》影片档案</h3>
+            <p>以城市夜班工作者为线索的剧情片，强调人物关系与节奏铺陈，适合喜欢慢叙事的观众。</p>
+            <div class="meta"><span class="tag">剧情</span><span>96 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem">
+              <button class="icon-btn like-btn" data-count="128">赞 <b>128</b></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="骚av纪录类影片的自然取景画面示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《山线以北》纪录档案</h3>
+            <p>记录山地区域的季节变化与日常劳作，画面克制，信息密度集中在环境细节与口述片段。</p>
+            <div class="meta"><span class="tag">纪录</span><span>72 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem">
+              <button class="icon-btn like-btn" data-count="96">赞 <b>96</b></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="悬疑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="骚av悬疑类影片的暗调灯光剧照示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《第七封信》影片档案</h3>
+            <p>围绕一封迟到多年的信件推进线索，结构上采用双线叙事，适合喜欢推理过程的观众。</p>
+            <div class="meta"><span class="tag">悬疑</span><span>108 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem">
+              <button class="icon-btn like-btn" data-count="161">赞 <b>161</b></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="喜剧">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="骚av喜剧类影片的轻松场景剧照示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《周五下午三点》影片档案</h3>
+            <p>以小型办公室为舞台的轻喜剧，对白密集、节奏明快，适合碎片时间分次观看。</p>
+            <div class="meta"><span class="tag">喜剧</span><span>84 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem">
+              <button class="icon-btn like-btn" data-count="207">赞 <b>207</b></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="短片">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="骚av短片类影片的镜头取景示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《三分钟车站》短片档案</h3>
+            <p>在单一场景里完成情绪转折，剧本精简，适合作为短片叙事结构的观察样本。</p>
+            <div class="meta"><span class="tag">短片</span><span>18 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem">
+              <button class="icon-btn like-btn" data-count="74">赞 <b>74</b></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="剧情">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="骚av剧情类影片的街头取景示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《旧站台》影片档案</h3>
+            <p>用车站这个固定空间串起三段人物故事，结构清晰，适合作为剧情类影片的入门选择。</p>
+            <div class="meta"><span class="tag">剧情</span><span>112 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem">
+              <button class="icon-btn like-btn" data-count="143">赞 <b>143</b></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankingTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">热榜推荐</span>
+        <h2 id="rankingTitle">骚av 本期内容热度榜</h2>
+        <p>榜单参考浏览完成度、收藏量与解析阅读量综合生成，每期更新一次，仅作为浏览参考。</p>
+      </div>
+      <div class="rank-list" id="rankList">
+        <div class="rank-item"><span class="rank-num">1</span><div class="rank-main"><strong>《第七封信》影片档案</strong><span>悬疑 · 双线叙事 · 解析阅读量领先</span></div><span class="rank-score">9.6</span></div>
+        <div class="rank-item"><span class="rank-num">2</span><div class="rank-main"><strong>《周五下午三点》影片档案</strong><span>喜剧 · 对白密集 · 收藏增长明显</span></div><span class="rank-score">9.3</span></div>
+        <div class="rank-item"><span class="rank-num">3</span><div class="rank-main"><strong>《长夜回声》影片档案</strong><span>剧情 · 慢叙事 · 完播率稳定</span></div><span class="rank-score">9.1</span></div>
+        <div class="rank-item"><span class="rank-num">4</span><div class="rank-main"><strong>《山线以北》纪录档案</strong><span>纪录 · 环境细节 · 长尾阅读高</span></div><span class="rank-score">8.8</span></div>
+        <div class="rank-item"><span class="rank-num">5</span><div class="rank-main"><strong>《旧站台》影片档案</strong><span>剧情 · 三段式结构 · 入门友好</span></div><span class="rank-score">8.5</span></div>
+        <div class="rank-item"><span class="rank-num">6</span><div class="rank-main"><strong>《三分钟车站》短片档案</strong><span>短片 · 单场景 · 结构样本</span></div><span class="rank-score">8.2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">内容解析</span>
+        <h2 id="insightTitle">读懂骚av内容聚合背后的整理逻辑</h2>
+        <p>内容聚合平台不是简单的列表堆叠，而是对信息层级、标签颗粒度与更新节奏的长期维护。</p>
+      </div>
+      <div class="article-grid">
+        <article class="prose">
+          <h3>一、标签颗粒度决定浏览效率</h3>
+          <p>在影视视频点播场景里，用户最常见的困惑不是“没有内容”，而是“不知道从哪里开始”。骚av把标签拆成题材、时长、叙事节奏三个维度，避免单一标签过宽。比如“剧情”这个大类下，再以慢叙事、群像、单场景等细分描述补充，让筛选结果更贴近真实需求。</p>
+          <blockquote>标签不是越多越好，而是要能回答“我想看什么”和“我现在有多少时间”这两个问题。</blockquote>
+          <h3>二、聚合专题承担选题助手角色</h3>
+          <p>内容聚合平台的一个关键价值，是把零散的影片组织成有主题的观看序列。骚av的专题会围绕一个明确的观察角度展开，例如“单场景叙事”“城市夜班题材”“短时长结构样本”，每个专题控制在六到十个条目，既保证主题集中，也不至于让浏览者疲劳。</p>
+          <p>专题页会附上一段导语，说明选择标准与推荐顺序。这样用户在进入具体影片之前，已经建立了基本预期，点播决策也更从容。</p>
+          <h3>三、榜单与解析的双轨参考</h3>
+          <p>榜单反映即时的浏览热度，解析提供相对稳定的背景信息。两者结合，可以降低单一指标带来的偏差。骚av在榜单条目旁标注热度构成，让读者知道分数来自完播率、收藏量还是解析阅读量，而不是一个难以解释的综合数字。</p>
+          <h3>四、更新节奏与内容维护</h3>
+          <p>内容聚合需要持续维护。骚av每月整理新增条目，复核旧有条目的标签是否仍然准确，并对长期无人浏览的条目做降权处理。这样的维护工作不显眼，但决定了平台长期的可读性与可信度。</p>
+          <p>对于希望系统了解影视视频点播内容的用户来说，稳定的更新节奏比一次性的海量堆叠更有价值。骚av选择把精力放在结构化整理上，让每一次浏览都更接近目标。</p>
+        </article>
+        <aside aria-label="相关内容侧栏">
+          <div class="side-box">
+            <h3>热门标签</h3>
+            <ul>
+              <li># 单场景叙事</li>
+              <li># 双线结构</li>
+              <li># 城市夜班题材</li>
+              <li># 短时长样本</li>
+              <li># 环境纪录</li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h3>编辑提示</h3>
+            <p style="font-size:.88rem;color:var(--ink-2);margin:0 0 .7rem">复制本页链接可分享给朋友，便于一起对照影片档案。</p>
+            <button class="icon-btn" id="copyBtn">复制链接</button>
+          </div>
+          <div class="side-box">
+            <h3>投稿入口</h3>
+            <p style="font-size:.88rem;color:var(--ink-2);margin:0 0 .7rem">如果你有影片解析或专题建议，可以通过投稿入口提交。</p>
+            <button class="icon-btn" id="submitBtn">我要投稿</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">使用指南</span>
+        <h2 id="guideTitle">在骚av高效浏览的三步方法</h2>
+        <p>从导航到筛选再到收藏，建立自己的浏览路径，比漫无目的地点开更省时间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>第一步：用导航定大类</h3>
+            <p>先通过顶部导航进入影片导航或热榜推荐，明确本次浏览是“找方向”还是“看热度”，避免两个目标混在一起。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第二步：用标签做筛选</h3>
+            <p>在影片导航中使用标签筛选，把范围缩小到两到三个候选条目，再阅读档案说明，减少反复跳转。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第三步：收藏与反馈</h3>
+            <p>遇到感兴趣的条目先收藏，点赞与投稿反馈会帮助平台优化后续的排序与专题组合。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于骚av与影视视频点播的常见问题</h2>
+        <p>点击问题展开答案，了解内容聚合平台的使用方式与内容维护原则。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">骚av 的影片档案包含哪些信息？</button>
+          <div class="faq-a"><p>档案通常包含基础信息、叙事特点、适合的观看场景与标签分类，帮助读者在点播前建立清晰预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单是如何生成的？</button>
+          <div class="faq-a"><p>榜单综合完播率、收藏量与解析阅读量等指标生成，每期更新一次，仅作为浏览参考而非绝对标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容聚合专题多久更新？</button>
+          <div class="faq-a"><p>专题按月度节奏整理，围绕明确的观察角度组织条目，并附上选择标准与推荐顺序说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向骚av提交建议？</button>
+          <div class="faq-a"><p>可通过内容解析板块的投稿入口提交影片解析或专题建议，平台会定期整理并评估可行性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">从骚av开始，把视频点播浏览变得有条理</h2>
+          <p>先用导航定方向，再用标签做筛选，最后用收藏记录偏好。稳定、清晰、可持续维护的内容体系，是内容聚合平台长期价值的来源。</p>
+        </div>
+        <a class="btn btn-primary" href="#library">进入影片导航</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>骚av</h3>
+        <p style="font-size:.88rem;color:#c3c8e2;margin:0">影视视频点播与内容聚合品牌，专注内容整理、榜单参考与专题解析，让浏览更有方向。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#library">影片导航</a></li>
+          <li><a href="#ranking">热榜推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#insight">内容解析</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>投稿与建议：通过站内投稿入口</li>
+          <li>内容纠错：欢迎反馈</li>
+          <li>更新时间：2026/12/3</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 骚av · 影视视频点播与内容聚合平台</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var navToggle = document.getElementById('navToggle');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var grid = document.getElementById('cardGrid');
+  var chips = document.querySelectorAll('#filterBar .chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      grid.querySelectorAll('.card').forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-tag') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选：' + chip.textContent + '（' + shown + ' 条）');
+    });
+  });
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var b = like.querySelector('b');
+      var base = parseInt(like.getAttribute('data-count'),10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        b.textContent = base;
+        like.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        b.textContent = base + 1;
+        like.setAttribute('aria-pressed','true');
+        showToast('点赞成功');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('请手动复制地址栏链接'); });
+    }else{
+      showToast('链接：' + url);
+    }
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '投稿请附上影片名称、解析要点与推荐理由，平台会按专题方向评估并回复，感谢你的支持。');
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var tip = document.getElementById('searchTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = input.value.trim();
+    if(!kw){ tip.textContent = '请输入关键词后再搜索'; return; }
+    var found = [];
+    grid.querySelectorAll('.card').forEach(function(card){
+      var text = card.textContent;
+      if(text.indexOf(kw) !== -1) found.push(card.querySelector('h3').textContent);
+    });
+    if(found.length){
+      tip.textContent = '找到 ' + found.length + ' 条相关内容：' + found.slice(0,2).join('、');
+    }else{
+      tip.textContent = '暂未匹配到“' + kw + '”，可尝试剧情、纪录、悬疑等标签';
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
