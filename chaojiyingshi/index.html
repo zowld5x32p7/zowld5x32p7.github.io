@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超级影视在线观看高清_超级影视高清片源在线播放_超级影视在线观看高清平台</title>
+<meta name="description" content="超级影视在线观看高清平台，汇聚电影、剧集、综艺与纪录片高清片源，支持多端流畅播放、智能推荐与收藏追剧，打造舒适的高清观影体验。">
+<meta name="keywords" content="超级影视在线观看高清,超级影视,高清在线观看,高清片源,在线影视">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#0d5bd6;
+  --brand-deep:#08327a;
+  --accent:#ff5b3c;
+  --accent-soft:#ffe7e1;
+  --ink:#12223a;
+  --ink-2:#3d4f6b;
+  --muted:#6b7c95;
+  --line:#dbe4f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,45,100,.10);
+  --shadow-lg:0 18px 46px rgba(13,45,100,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px;}
+.section{padding:64px 0;}
+.section-head{margin-bottom:32px;max-width:760px;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:#e6eefc;padding:4px 12px;border-radius:999px;margin-bottom:14px;
+}
+h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:-.01em;}
+h2{font-size:clamp(1.5rem,3.2vw,2.05rem);color:var(--ink);margin-bottom:12px;}
+h3{font-size:1.12rem;color:var(--ink);margin-bottom:8px;}
+p{color:var(--ink-2);}
+.lead{font-size:1.02rem;color:var(--muted);margin-top:10px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:68px;}
+.logo{
+  font-size:1.24rem;font-weight:900;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(255,91,60,.16);
+}
+.nav-links{display:flex;gap:6px;margin-left:auto;}
+.nav-links a{
+  padding:8px 14px;border-radius:10px;font-size:.93rem;color:var(--ink-2);
+  font-weight:600;transition:background .18s,color .18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaf1fd;color:var(--brand);outline:none;}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.22s;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.22s;
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.nav-toggle.open span{background:transparent;}
+.nav-toggle.open span::before{transform:translateY(6px) rotate(45deg);}
+.nav-toggle.open span::after{transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -10%,rgba(255,91,60,.22),transparent 62%),
+    radial-gradient(900px 520px at 4% 0%,rgba(13,91,214,.20),transparent 60%),
+    linear-gradient(160deg,#0a2a62 0%,#0d4aa8 52%,#1462d8 100%);
+  color:#fff;
+  padding:78px 0 88px;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to bottom,rgba(244,247,252,0),var(--bg));
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:2;}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.95rem);
+  color:#fff;margin-bottom:18px;letter-spacing:-.02em;
+}
+.hero h1 em{font-style:normal;color:#ffd166;}
+.hero p{color:#d3e2ff;font-size:1.03rem;max-width:560px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 26px;border-radius:12px;font-weight:700;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,91,60,.36);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,91,60,.46);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap;}
+.hero-stats .num{font-size:1.6rem;font-weight:800;color:#fff;display:block;line-height:1.2;}
+.hero-stats .lbl{font-size:.82rem;color:#b6cdf4;letter-spacing:.04em;}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.26);transform:rotate(-1.2deg);
+  transition:transform .3s;
+}
+.hero-poster:hover{transform:rotate(0) translateY(-4px);}
+.hero-poster figcaption{
+  background:rgba(4,22,55,.86);color:#cfe0ff;font-size:.8rem;
+  padding:10px 14px;letter-spacing:.03em;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow);margin-top:-46px;position:relative;z-index:5;
+}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:#f2f6fd;border-radius:10px;padding:10px 14px;border:1px solid transparent;transition:.2s;}
+.search-box:focus-within{border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px rgba(13,91,214,.10);}
+.search-box input{flex:1;border:none;outline:none;background:transparent;font-size:.95rem;color:var(--ink);}
+.search-box input::placeholder{color:#8b9bb4;}
+.search-box .ico{color:var(--muted);font-size:1rem;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;}
+.tag{
+  padding:8px 16px;border-radius:999px;background:#eef3fc;color:var(--ink-2);
+  font-size:.86rem;font-weight:600;border:1px solid transparent;transition:.18s;
+}
+.tag:hover{background:#e0eafb;color:var(--brand);}
+.tag.active{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(13,91,214,.28);}
+
+/* Cards */
+.grid{display:grid;gap:24px;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3d7f5;}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce6f5;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .badge{
+  position:absolute;top:12px;left:12px;background:rgba(8,50,122,.86);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.04em;backdrop-filter:blur(4px);
+}
+.card .badge.hot{background:rgba(255,91,60,.92);}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;}
+.card p{font-size:.92rem;color:var(--ink-2);}
+.card .card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  padding-top:12px;border-top:1px dashed var(--line);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:7px;font-size:.86rem;font-weight:700;
+  color:var(--muted);padding:6px 12px;border-radius:10px;border:1px solid var(--line);
+  transition:.18s;
+}
+.like-btn:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft);}
+.like-btn.liked{color:#fff;background:var(--accent);border-color:var(--accent);}
+.like-btn.liked .heart{transform:scale(1.14);}
+.heart{display:inline-block;transition:transform .2s;}
+.fav-btn{font-size:.84rem;font-weight:700;color:var(--brand);padding:6px 10px;border-radius:10px;transition:.18s;}
+.fav-btn:hover{background:#eaf1fd;}
+.fav-btn.saved{color:#0f7a4d;background:#e3f7ee;}
+
+/* Feature / why */
+.why{background:linear-gradient(180deg,#ffffff 0%,#f4f7fc 100%);}
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 22px;box-shadow:var(--shadow);transition:.22s;
+}
+.feature:hover{transform:translateY(-5px);border-color:#c3d7f5;box-shadow:var(--shadow-lg);}
+.feature .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  font-size:1.3rem;background:#e8f0fe;color:var(--brand);margin-bottom:14px;
+}
+.feature p{font-size:.92rem;}
+
+/* Splash / list */
+.list-row{
+  display:flex;align-items:center;gap:18px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+  transition:.2s;margin-bottom:12px;
+}
+.list-row:hover{border-color:#c3d7f5;box-shadow:var(--shadow);transform:translateX(4px);}
+.rank{
+  width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#eef3fc;color:var(--brand);
+}
+.rank.top{background:var(--accent);color:#fff;}
+.list-row .info{flex:1;min-width:0;}
+.list-row .info strong{display:block;font-size:.98rem;color:var(--ink);}
+.list-row .info span{font-size:.83rem;color:var(--muted);}
+.list-row .score{font-weight:800;color:var(--accent);font-size:1rem;flex:none;}
+
+/* Two column article */
+.article-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start;}
+.prose h3{margin-top:26px;}
+.prose h3:first-child{margin-top:0;}
+.prose p{margin-bottom:14px;font-size:.96rem;}
+.quote{
+  border-left:4px solid var(--brand);background:#eef3fc;border-radius:0 12px 12px 0;
+  padding:18px 22px;margin:22px 0;font-size:.95rem;color:var(--brand-deep);font-weight:600;
+}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);margin-bottom:20px;
+}
+.aside-card ul li{
+  padding:11px 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);
+  display:flex;gap:10px;align-items:flex-start;
+}
+.aside-card ul li:last-child{border-bottom:none;}
+.aside-card ul li b{color:var(--brand);flex:none;}
+.copy-btn{
+  width:100%;padding:12px;border-radius:10px;background:#eef3fc;color:var(--brand);
+  font-weight:700;font-size:.9rem;transition:.18s;
+}
+.copy-btn:hover{background:var(--brand);color:#fff;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;position:relative;box-shadow:var(--shadow);transition:.22s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:2.2rem;font-weight:900;color:#dce8fb;position:absolute;top:14px;right:20px;
+  letter-spacing:-.04em;
+}
+.step h3{color:var(--brand-deep);}
+.step p{font-size:.92rem;}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:12px;overflow:hidden;transition:.2s;
+}
+.faq-item.open{border-color:#c3d7f5;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;padding:18px 22px;font-weight:700;font-size:.96rem;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 20px;font-size:.92rem;color:var(--ink-2);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0a2a62,#0d4aa8 60%,#1a6ce0);
+  border-radius:24px;padding:56px 40px;color:#fff;text-align:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.cta::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:rgba(255,91,60,.26);filter:blur(20px);top:-140px;right:-80px;
+}
+.cta h2{color:#fff;position:relative;}
+.cta p{color:#cfe0ff;max-width:620px;margin:12px auto 26px;position:relative;}
+.cta .btn{position:relative;}
+
+/* Footer */
+.site-footer{background:#081d3f;color:#b9cbe8;padding:56px 0 26px;margin-top:64px;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:14px;font-weight:700;}
+.site-footer a{color:#b9cbe8;font-size:.9rem;display:block;padding:5px 0;transition:.18s;}
+.site-footer a:hover{color:#fff;padding-left:4px;}
+.site-footer p{color:#8fa6c8;font-size:.9rem;}
+.footer-logo{font-size:1.15rem;font-weight:900;color:#fff;margin-bottom:12px;display:flex;align-items:center;gap:9px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:22px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#8fa6c8;
+}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(13,91,214,.4);opacity:0;pointer-events:none;
+  transition:.28s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.empty-tip{display:none;padding:40px 0;text-align:center;color:var(--muted);font-size:.95rem;}
+.empty-tip.show{display:block;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:38px;}
+  .hero-poster{max-width:540px;transform:none;}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;gap:28px;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .section{padding:44px 0;}
+  .nav-toggle{display:flex;}
+  .nav-links{
+    display:none;position:absolute;top:68px;left:0;right:0;
+    flex-direction:column;background:#fff;padding:12px 20px 20px;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);gap:4px;margin-left:0;
+  }
+  .nav-links.show{display:flex;}
+  .nav-links a{padding:12px 14px;}
+  .hero{padding:56px 0 70px;}
+  .hero-stats{gap:24px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .feature-list{grid-template-columns:1fr;}
+  .filter-bar{margin-top:-30px;padding:14px;}
+  .cta{padding:40px 22px;border-radius:18px;}
+  .footer-grid{grid-template-columns:1fr;gap:24px;}
+  .list-row{padding:12px 14px;gap:12px;}
+  .list-row .score{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>超级影视在线观看高清</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#recommend">高清推荐</a>
+      <a href="#why">平台优势</a>
+      <a href="#ranking">热播榜单</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">超清片源 · 多端同步</span>
+        <h1 id="hero-title">超级影视在线观看高清<br>随时随地享受<em>沉浸式高清观影</em></h1>
+        <p>超级影视在线观看高清频道精选电影、剧集、综艺与纪录片，提供稳定流畅的高清片源与智能推荐。无需复杂设置，打开即可观看，让每一次追剧都清晰、从容、有温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览高清片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">12800+</span><span class="lbl">高清片源</span></div>
+          <div><span class="num">36</span><span class="lbl">内容专题</span></div>
+          <div><span class="num">99.2%</span><span class="lbl">流畅播放率</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="超级影视在线观看高清的家庭影院银幕与舒适观影环境" width="900" height="560" loading="eager">
+        <figcaption>超级影视高清片源 · 客厅大屏与移动端同步播放</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Filter + Cards -->
+  <div class="wrap">
+    <div class="filter-bar" role="search">
+      <label class="search-box" for="searchInput">
+        <span class="ico">🔍</span>
+        <input id="searchInput" type="search" placeholder="搜索高清片名、类型或关键词，如：悬疑、家庭、纪录片" autocomplete="off">
+      </label>
+      <div class="tags" id="tagGroup" role="group" aria-label="题材筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="电影">电影</button>
+        <button class="tag" data-tag="剧集">剧集</button>
+        <button class="tag" data-tag="纪录片">纪录片</button>
+        <button class="tag" data-tag="综艺">综艺</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="recommend" aria-labelledby="recommend-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">今日高清精选</span>
+        <h2 id="recommend-title">超级影视在线观看高清片单</h2>
+        <p class="lead">从口碑电影到热门剧集，围绕高清画质与顺畅播放，为你整理值得反复打开的片单。点击收藏即可在稍后继续观看。</p>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tag="电影" data-key="远山灯塔 剧情 电影 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=80" alt="电影远山灯塔的高清剧照与海岸光影" width="800" height="500" loading="lazy">
+            <span class="badge hot">高分推荐</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>电影</span><span>剧情 / 家庭</span><span>128 分钟</span></div>
+            <h3>远山灯塔</h3>
+            <p>一座海边灯塔与三代人的守望，镜头语言克制而细腻。超级影视在线观看高清版本保留原始颗粒质感，适合在安静的夜晚慢慢看完。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="326"><span class="heart">♥</span><span class="count">326</span> 人喜欢</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-key="城市微光 剧集 都市 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="剧集城市微光的高清都市夜景画面" width="800" height="500" loading="lazy">
+            <span class="badge">连载更新</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>剧集</span><span>都市 / 情感</span><span>更新至 24 集</span></div>
+            <h3>城市微光</h3>
+            <p>讲述普通人在城市缝隙中相互照亮的故事。超级影视高清片源支持连贯追剧，切换集数时自动记忆进度，减少重复寻找的麻烦。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="518"><span class="heart">♥</span><span class="count">518</span> 人喜欢</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-key="蓝色星球线 纪录片 自然 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80" alt="自然纪录片蓝色星球线中的高清海浪画面" width="800" height="500" loading="lazy">
+            <span class="badge">画质优选</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>纪录片</span><span>自然 / 生态</span><span>共 6 集</span></div>
+            <h3>蓝色星球线</h3>
+            <p>从浅海到深海沟，记录海洋生命的迁徙与呼吸。超级影视在线观看高清版本在色彩层次和水体细节上表现稳定，适合大屏观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="274"><span class="heart">♥</span><span class="count">274</span> 人喜欢</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-key="周末开放麦 综艺 音乐 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="音乐综艺周末开放麦的高清舞台灯光现场" width="800" height="500" loading="lazy">
+            <span class="badge">每周更新</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>综艺</span><span>音乐 / 现场</span><span>共 12 期</span></div>
+            <h3>周末开放麦</h3>
+            <p>把小型现场搬进屏幕，歌手与观众近距离互动。高清音画同步是这档节目的看点，超级影视在线观看高清让细节与情绪都不被压缩。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="461"><span class="heart">♥</span><span class="count">461</span> 人喜欢</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-key="第七码头 电影 悬疑 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="悬疑电影第七码头的阴雨码头场景高清剧照" width="800" height="500" loading="lazy">
+            <span class="badge">口碑新片</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>电影</span><span>悬疑 / 犯罪</span><span>116 分钟</span></div>
+            <h3>第七码头</h3>
+            <p>一桩旧案牵连出多条人物线索，叙事节奏紧密。超级影视高清片源在暗部细节上进行优化，夜戏层次清晰，不易糊成一片。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="389"><span class="heart">♥</span><span class="count">389</span> 人喜欢</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-key="四季书房 剧集 治愈 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="治愈剧集四季书房的明亮阅读空间高清画面" width="800" height="500" loading="lazy">
+            <span class="badge">治愈系</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>剧集</span><span>治愈 / 生活</span><span>共 16 集</span></div>
+            <h3>四季书房</h3>
+            <p>一家旧书店的四季流转，串起店主与读者的日常片段。画面色调温和，正是超级影视在线观看高清所擅长呈现的细腻质感。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="205"><span class="heart">♥</span><span class="count">205</span> 人喜欢</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的高清片单，换个关键词或切换题材试试。</p>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">为什么选择我们</span>
+        <h2 id="why-title">让超级影视在线观看高清更省心</h2>
+        <p class="lead">高清不只是分辨率数字，更是播放稳定、加载迅速、字幕清晰与界面友好的综合体验。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="icon">🎬</div>
+          <h3>高清画质呈现</h3>
+          <p>超级影视在线观看高清对片源进行统一整理，画面锐度与色彩层次稳定，动态场景减少拖影，适合大屏与移动端切换。</p>
+        </div>
+        <div class="feature">
+          <div class="icon">⚡</div>
+          <h3>播放加载流畅</h3>
+          <p>页面结构轻量，减少无关等待。预览、选集与继续观看入口清晰，让高清观看的每一步都更直接。</p>
+        </div>
+        <div class="feature">
+          <div class="icon">📱</div>
+          <h3>多端自适应</h3>
+          <p>手机、平板与桌面端保持一致的信息层级，超级影视高清片源在窄屏下仍保留完整功能，阅读与观看都不拥挤。</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🔖</div>
+          <h3>收藏与追剧</h3>
+          <p>喜欢的片目可一键收藏，状态即时反馈。下次继续观看时，不必重新翻找，超级影视在线观看高清替你记住进度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking -->
+  <section class="section" id="ranking" aria-labelledby="ranking-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热播榜单</span>
+        <h2 id="ranking-title">高清热播片目一览</h2>
+        <p class="lead">根据近期浏览与收藏热度整理的片目参考，帮助你快速找到适合当下心情的高清内容。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <div class="list-row"><span class="rank top">1</span><div class="info"><strong>城市微光</strong><span>都市剧集 · 高清连载 · 更新至 24 集</span></div><span class="score">9.4</span></div>
+          <div class="list-row"><span class="rank top">2</span><div class="info"><strong>周末开放麦</strong><span>音乐综艺 · 高清音画 · 每周更新</span></div><span class="score">9.2</span></div>
+          <div class="list-row"><span class="rank top">3</span><div class="info"><strong>远山灯塔</strong><span>剧情电影 · 高清修复 · 128 分钟</span></div><span class="score">9.0</span></div>
+          <div class="list-row"><span class="rank">4</span><div class="info"><strong>第七码头</strong><span>悬疑电影 · 高清片源 · 116 分钟</span></div><span class="score">8.9</span></div>
+        </div>
+        <div>
+          <div class="list-row"><span class="rank">5</span><div class="info"><strong>蓝色星球线</strong><span>自然纪录片 · 高清画质 · 共 6 集</span></div><span class="score">8.8</span></div>
+          <div class="list-row"><span class="rank">6</span><div class="info"><strong>四季书房</strong><span>治愈剧集 · 高清片源 · 共 16 集</span></div><span class="score">8.7</span></div>
+          <div class="list-row"><span class="rank">7</span><div class="info"><strong>长巷晚风</strong><span>生活电影 · 高清片源 · 104 分钟</span></div><span class="score">8.6</span></div>
+          <div class="list-row"><span class="rank">8</span><div class="info"><strong>星轨之下</strong><span>科教纪录片 · 高清画质 · 共 4 集</span></div><span class="score">8.5</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guide-title">超级影视在线观看高清的实用建议</h2>
+        <p class="lead">从网络环境到播放设置，几个小习惯就能明显提升高清观看体验。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>选择合适的清晰度</h3>
+          <p>超级影视在线观看高清提供多档清晰度选择。移动网络下建议先使用自适应清晰度，进入稳定的无线网络后再切换到高清或超清，可以在流量与画质之间取得平衡。对于画面细节丰富的纪录片与电影，高清档位能更好还原光影层次。</p>
+          <h3>合理安排观影时段</h3>
+          <p>晚间是观影高峰，提前将想看的片目加入收藏，可以省去临时搜索的时间。超级影视高清片源按题材整理，剧集、电影、纪录片与综艺各有入口，追剧时也能更快定位到上次观看的集数。</p>
+          <div class="quote">清晰只是起点，顺畅才是关键。超级影视在线观看高清把片源整理、播放进度与收藏状态放在一起，让观影回归内容本身。</div>
+          <h3>用大屏获得更好体验</h3>
+          <p>如果家中有电视或投影设备，将移动端与客厅大屏结合使用，是超级影视在线观看高清的常见方式。大屏更适合观看自然纪录片与画面构图讲究的电影；通勤或休息间隙，则可以用手机继续追剧，保持进度连贯。</p>
+          <h3>关注片单更新节奏</h3>
+          <p>剧集与综艺通常按周更新，电影与纪录片则更集中在周末。围绕超级影视在线观看高清的片单会定期整理热播内容与口碑新片，适合在碎片时间快速浏览，挑选下一部要看的作品。</p>
+          <h3>保持设备与网络状态</h3>
+          <p>高清播放对网络稳定性有一定要求。观看前关闭占用带宽的后台下载，保持设备存储空间充足，并在浏览器更新后重新打开页面，通常可以避免卡顿与画面模糊。超级影视在线观看高清页面本身结构轻量，在网络条件一般时也能较快加载信息。</p>
+        </div>
+        <aside>
+          <div class="aside-card">
+            <h3>快速上手清单</h3>
+            <ul>
+              <li><b>01</b><span>先确认网络状态，再选择高清档位</span></li>
+              <li><b>02</b><span>收藏想看的片目，稍后继续观看</span></li>
+              <li><b>03</b><span>剧集优先使用选集入口，减少翻找</span></li>
+              <li><b>04</b><span>纪录片与电影建议搭配大屏观看</span></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>分享本期高清片单</h3>
+            <p style="font-size:.9rem;margin-bottom:14px;">把页面链接复制给同样喜欢高清观影的朋友，一起挑选本周片目。</p>
+            <button class="copy-btn" id="copyBtn">复制页面链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="section" style="background:#ffffff;" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">三步开始</span>
+        <h2 id="steps-title">轻松开启高清观影</h2>
+        <p class="lead">无需繁琐注册流程，按照三个步骤即可进入超级影视在线观看高清的片单世界。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>浏览与筛选</h3>
+          <p>通过题材标签与搜索框快速定位感兴趣的内容，超级影视高清片源按电影、剧集、纪录片与综艺分类，查找更直观。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与追剧</h3>
+          <p>点击收藏保存片目，按钮状态即时变化。下次回到页面时，可以优先从收藏与热播榜单继续选择。</p>
+        </div>
+        <div class="step">
+          <h3>选择清晰度观看</h3>
+          <p>根据网络与设备情况选择合适清晰度，超级影视在线观看高清在移动端与桌面端均保持一致的观看体验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于超级影视在线观看高清</h2>
+        <p class="lead">整理用户常问的几个问题，帮助你更快了解高清观看方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">超级影视在线观看高清需要注册账号吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>浏览片单与查看内容介绍无需复杂操作，收藏与追剧记录会以本地状态保留，方便再次访问时继续选择想看的片目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高清画质对网络要求高吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>高清播放建议在稳定的无线网络环境下进行。若出现加载缓慢，可先切换到自适应清晰度，待网络稳定后再调整回高清档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧集更新后会自动提醒吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>收藏的剧集会出现在片单的收藏状态中，回到页面即可看到更新提示。建议定期查看热播榜单与推荐片区，获取最新片目信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么不同片目的清晰度表现不同？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>片源本身的拍摄规格与后期处理会影响最终观感。超级影视在线观看高清会在页面中标注画质优选片目，方便优先选择细节更完整的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在手机上收藏后到电脑继续看吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>页面采用一致的片单结构，在不同设备上都能找到相同片目。收藏状态以当前浏览器为准，建议使用同一浏览器获得更连贯的体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">现在开始，选择你的高清片单</h2>
+        <p>超级影视在线观看高清持续整理电影、剧集、综艺与纪录片片源，用清晰画面与顺畅体验陪你度过每一个观影时刻。</p>
+        <a class="btn btn-primary" href="#recommend">返回高清推荐</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="dot" style="width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;"></span>超级影视在线观看高清</div>
+        <p>专注高清片源整理与观影体验优化，覆盖电影、剧集、纪录片与综艺内容，让超级影视在线观看高清更简单、更舒适。</p>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <a href="#recommend">高清电影</a>
+        <a href="#recommend">热播剧集</a>
+        <a href="#recommend">自然纪录片</a>
+        <a href="#recommend">音乐综艺</a>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <a href="#guide">观影指南</a>
+        <a href="#why">平台优势</a>
+        <a href="#faq">常见问题</a>
+        <a href="#ranking">热播榜单</a>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <a href="#top">返回顶部</a>
+        <a href="#recommend">今日精选</a>
+        <a href="#guide">清晰度建议</a>
+        <a href="#faq">收藏说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 超级影视在线观看高清 · 内容介绍与片单整理</span>
+      <span>页面内容为高清观影信息参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('show');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      var current = parseInt(countEl.textContent, 10) || base;
+      countEl.textContent = liked ? current + 1 : current - 1;
+      showToast(liked ? '已加入喜欢，感谢你的反馈' : '已取消喜欢');
+    });
+  });
+
+  // favorites
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏该高清片目' : '已取消收藏');
+    });
+  });
+
+  // filter + search
+  var tagGroup = document.getElementById('tagGroup');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = !kw || key.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tagGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagGroup.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // copy link
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('页面链接：' + url);
+    }
+  });
+
+  // to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "超级影视在线观看高清",
+      "url": "https://www.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "超级影视在线观看高清平台，汇聚电影、剧集、综艺与纪录片高清片源，支持多端流畅播放与收藏追剧。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "超级影视在线观看高清",
+      "description": "提供高清片源整理与在线观影信息参考的品牌站点，覆盖电影、剧集、纪录片与综艺内容。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
